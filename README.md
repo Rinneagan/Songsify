@@ -42,6 +42,10 @@ Songsify is a simple Python tool that automatically downloads YouTube songs as M
      ```
    - Or install yt-dlp as a standalone binary from their GitHub releases.
 
+   - On Windows:(Best practice is to install globally)
+   winget install yt-dlp
+   winget install ffmpeg
+
 ## Usage
 1. Start the script:
    ```sh
